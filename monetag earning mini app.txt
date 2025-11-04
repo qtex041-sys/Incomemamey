@@ -191,7 +191,7 @@ h1 {
 </div>
 
 <!-- Monetag SDK -->
-<script src='//libtl.com/sdk.js' data-zone='10081091' data-sdk='show_10081091'></script>
+<script src='//libtl.com/sdk.js' data-zone='10140506' data-sdk='show_10140506'></script>
 
 <script>
 let watchedAdsCount = parseInt(localStorage.getItem('watchedAdsCount')) || 0;
@@ -209,7 +209,7 @@ document.getElementById('watch-ad-btn').disabled = true;
 
 // Check SDK
 function checkSDK(){
-    if(typeof window.show_10081091 === 'function'){
+    if(typeof window.show_10140506 === 'function'){
         monetagLoaded = true;
         document.getElementById('watch-ad-btn').disabled = false;
         console.log('Monetag SDK Loaded');
@@ -269,3 +269,4 @@ function withdrawPoints(){
 
 </body>
 </html>
+
